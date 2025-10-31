@@ -198,7 +198,7 @@
     "remark-gfm": "^3.0.1",
     "semver": "^7.5.3",
     "stylis-plugin-rtl": "^2.1.1",
-    "typeorm": "^0.3.17",
+    "typeorm": "^0.3.26",
     "uuid": "^9.0.0"
   },
   "devDependencies": {
